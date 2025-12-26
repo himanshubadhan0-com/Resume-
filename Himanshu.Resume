@@ -1,0 +1,76 @@
+\documentclass[a4paper,11pt]{article}
+
+% Packages
+\usepackage{latexsym}
+\usepackage{enumitem}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+% Formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\pagestyle{empty}
+
+\begin{document}
+
+%-------------------- Heading --------------------
+\begin{center}
+    {\Huge \textbf{Himanshu}} \\[4pt]
+    B.Tech CSE (3rd Year), SDDIET \\[2pt]
+    \href{mailto:your.email@example.com}{your.email@example.com} \,|\, +91-XXXXXXXXXX \\
+    \href{https://www.linkedin.com/in/yourlinkedin}{linkedin.com/in/yourlinkedin} \,|\, 
+    \href{https://github.com/yourgithub}{github.com/yourgithub}
+\end{center}
+
+%-------------------- Education --------------------
+\section*{Education}
+\begin{tabular}{p{0.7\linewidth} p{0.25\linewidth}}
+\textbf{SDDIET College}, Kurukshetra & 2022 -- Present \\
+B.Tech in Computer Science \& Engineering (CSE) & CGPA: --/10 (till 5th sem) \\[6pt]
+
+\textbf{Senior Secondary (Class XII)}, School Name & 2021 \\
+Percentage/Grade: --\% & \\[6pt]
+
+\textbf{Secondary (Class X)}, School Name & 2019 \\
+Percentage/Grade: --\% & \\
+\end{tabular}
+
+%-------------------- Skills --------------------
+\section*{Technical Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Programming:} C, C++, Java, Python
+    \item \textbf{Web Development:} HTML, CSS, JavaScript
+    \item \textbf{Database:} MySQL, DBMS
+    \item \textbf{Tools:} Git, GitHub, VS Code
+\end{itemize}
+
+%-------------------- Projects --------------------
+\section*{Projects}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Library Management System (C++)} – A console-based system to manage books, students, and borrowing records.
+    \item \textbf{Portfolio Website (HTML, CSS, JS)} – Personal website showcasing skills, education, and projects.
+    \item \textbf{Student Result Management (Java, MySQL)} – Application for storing and managing student results.
+\end{itemize}
+
+%-------------------- Internships / Training --------------------
+\section*{Internships / Training}
+\begin{itemize}[leftmargin=*]
+    \item Summer Training in \textbf{Web Development}, Learned frontend and backend basics.
+    \item Online Course in \textbf{Python for Data Science}.
+\end{itemize}
+
+%-------------------- Achievements --------------------
+\section*{Achievements}
+\begin{itemize}[leftmargin=*]
+    \item Participated in Coding Hackathon at [Institute/Event Name].
+    \item Secured 1st Position in [College/School Level Competition].
+\end{itemize}
+
+%-------------------- Extra Activities --------------------
+\section*{Extra-Curricular Activities}
+\begin{itemize}[leftmargin=*]
+    \item Member of College Coding Club.
+    \item Volunteer in Technical Fest at SDDIET.
+\end{itemize}
+
+\end{document}
